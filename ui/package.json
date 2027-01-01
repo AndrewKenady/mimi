@@ -16,27 +16,27 @@
 		"test:demo": "playwright test -c e2e-demo/playwright.config.ts"
 	},
 	"devDependencies": {
-		"@axe-core/playwright": "^4.14.0",
-		"@playwright/test": "^1.64.1",
-		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.1.1",
-		"@sveltejs/vite-plugin-svelte": "^7.3.1",
-		"@tailwindcss/vite": "^4.3.3",
-		"svelte": "^5.57.3",
-		"svelte-check": "^4.7.7",
+		"@axe-core/playwright": "^4.14.1",
+		"@playwright/test": "^1.66.1",
+		"@sveltejs/adapter-static": "^4.0.2",
+		"@sveltejs/kit": "^3.7.0",
+		"@sveltejs/vite-plugin-svelte": "^7.4.0",
+		"@tailwindcss/vite": "^4.3.5",
+		"svelte": "^5.63.0",
+		"svelte-check": "^4.8.2",
 		"tailwindcss": "^4.3.3",
 		"typescript": "^6.0.3",
-		"vite": "^8.3.5"
+		"vite": "^8.4.6"
 	},
 	"dependencies": {
-		"@fontsource-variable/inter": "^5.3.0",
-		"@fontsource-variable/jetbrains-mono": "^5.3.0",
-		"@fontsource-variable/source-serif-4": "^5.3.1",
-		"@lucide/svelte": "^1.62.0",
+		"@fontsource-variable/inter": "^6.0.1",
+		"@fontsource-variable/jetbrains-mono": "^6.0.1",
+		"@fontsource-variable/source-serif-4": "^6.0.2",
+		"@lucide/svelte": "^1.96.0",
 		"@protomaps/basemaps": "^5.7.2",
-		"dompurify": "^3.4.17",
-		"maplibre-gl": "^6.16.0",
-		"marked": "^18.1.2",
+		"dompurify": "^3.5.2",
+		"maplibre-gl": "^6.23.1",
+		"marked": "^18.4.5",
 		"pmtiles": "^4.5.0"
 	},
 	"imports": {
